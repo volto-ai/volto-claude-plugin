@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "volto": {
+      "type": "http",
+      "url": "https://mcp.volto.ai/mcp"
+    }
+  }
+}
