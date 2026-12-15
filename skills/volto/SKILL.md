@@ -27,7 +27,7 @@ agent they need is not included, say so: the workspace can ask Volto to add it.
 
 | The user wants | Volto agent | What comes back |
 |---|---|---|
-| What customers said, how many, quotes, which groups differ, why | Insights | An answer with counts, shares, group comparisons tested for chance, quotes and the limits of the data. Takes up to a few minutes. |
+| What customers said, how many, quotes, which groups differ, why | Insights | An answer with shares, group comparisons tested for chance, quotes and the limits of the data. Takes up to a few minutes. |
 | What the research already covers: was X ever asked, which project fits, what a project set out to learn, what reports found | Knowledge | An answer with its sources. Takes up to a minute. Does not count people. |
 | Where to focus, how to position, where the potential is, what to prioritise or stop | Strategy (`volto_help` lists it as Marketing agent) | Recommendations, each with its reasons from the customers' answers. |
 | Content to publish: blog, social posts, stories, newsletter, news posts | Content | First asks what the content is for, then offers insights to pick from, then drafts with their evidence. |
@@ -40,9 +40,7 @@ also when a report covers the topic.
 
 ## Tips to share with the user
 
-- Name the research project once. Follow-up questions in the same chat keep the context.
 - Ask one question at a time, in your own words. An agent asks back when a question is unclear.
-- Every number comes with its base, for example "12 of 40", because it is counted from your customers' answers.
 - An analysis can take a few minutes. When it is still running, ask "show the result" a moment later.
 - For content, say what it is for if you already know it (goal, occasion, channel, audience, tone). If not, the Content agent asks.
 - A news topic or a pasted article can be the hook of a post. Paste the article in full.

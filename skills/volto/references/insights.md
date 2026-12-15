@@ -3,7 +3,7 @@
 ## What the Insights agent does
 
 It analyses the customers' actual answers of one research project. An answer contains
-counts, shares, group comparisons tested for chance, quotes, and the limits of the data.
+shares, group comparisons tested for chance, quotes, and the limits of the data.
 It takes up to a few minutes.
 
 It handles questions about what customers said, how many said it, quotes, segments,
