@@ -8,9 +8,9 @@ customers answered, and finished reports. This plugin brings Volto into Claude.
 - **Connects the Volto connector**, so Claude can ask Volto's agents about your research:
   what customers said and how many, which groups differ and why, strategic
   recommendations, content drafts built on the findings, new research and surveys.
-- **Adds the `volto` skill**, which teaches Claude which Volto agent fits a job, how to
-  phrase requests, and how to combine agents in workflows such as going from a question
-  to a post or from your own material to a new research.
+- **Adds the `volto` skill**, which tells Claude how to work with Volto: finding the right
+  project, helping new users, handling Volto's answers and questions, briefing a new
+  research, and the order of steps for jobs that use several Volto agents.
 
 ## How to use it
 

@@ -1,7 +1,7 @@
 {
   "name": "volto",
   "displayName": "Volto",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Work with your Volto customer research in Claude: ask what customers said, get strategic recommendations, turn findings into content, and start new research and surveys. Connects the Volto connector and teaches Claude how to use it well.",
   "author": { "name": "Volto GmbH", "url": "https://volto.ai" },
   "homepage": "https://volto.ai",

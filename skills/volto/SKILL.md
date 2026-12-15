@@ -1,66 +1,52 @@
 ---
 name: volto
-description: How to get the most out of Volto in Claude - what Volto can do, which Volto agent fits a job, how to phrase requests, and step-by-step workflows that go from customer research to strategy, content, a new research or a survey. Use whenever the user mentions Volto, their customer research, surveys or what their customers said, asks what Volto can do, how to use it or for tips, or plans a job with several steps such as turning research into posts, a strategy or a new survey, even when they do not name Volto.
+description: Guides Claude in working with Volto, a workspace's customer research from voice surveys - finding the project, helping new users, handling Volto's answers, briefing a new research, and the order of steps for jobs that use several Volto agents. Use whenever the Volto connector is in the chat, or the user mentions Volto, asks what Volto can do or how to work with it, or asks about their customer research, surveys or what their customers said.
 ---
 
 # Working with Volto
 
-Volto holds a workspace's customer research: research projects, the voice surveys
-customers answered, and finished reports. Every Volto agent answers from those answers
-only, never from general knowledge.
+## When Volto is not connected
 
-The Volto connector's own instructions say how to call each tool. This skill is about
-the user: what they can ask, which agent fits, in what order, and what they get back.
-Where the two seem to differ on how to call a tool, follow the connector.
+When no Volto tool is in this chat, say that Volto is not connected yet. Give the user
+https://app.volto.ai/register to create a Volto account, and ask them to connect Volto in
+Claude and sign in. Do not answer questions about their research without it: Volto's
+answers come only from what their customers said.
 
-## When the user is new or asks what Volto can do
+## Finding the project
 
-Call `volto_help`, with the project when it is known. It returns the agents this
-workspace has, example questions built from the project's own groups and topics, short
-tips, and the agents the workspace's plan does not include.
+When the project for a question is not clear, find it with `volto_find_research`.
 
-Explain it in the user's language and in plain product terms: what they can ask and
-what comes back. Offer the examples as questions they can send right away. When an
-agent they need is not included, say so: the workspace can ask Volto to add it.
+## New users
 
-## Which agent for which job
+- After `volto_help`, offer its example questions in the user's language.
+- When the user asks how to work with Volto, also describe the jobs below that fit what
+  they want to do.
+- Tools can be missing, depending on the workspace's plan. When the user needs one that
+  is not there, say so; `volto_help` names what is included.
 
-| The user wants | Volto agent | What comes back |
-|---|---|---|
-| What customers said, how many, quotes, which groups differ, why | Insights | An answer with shares, group comparisons tested for chance, quotes and the limits of the data. Takes up to a few minutes. |
-| What the research already covers: was X ever asked, which project fits, what a project set out to learn, what reports found | Knowledge | An answer with its sources. Takes up to a minute. Does not count people. |
-| Where to focus, how to position, where the potential is, what to prioritise or stop | Marketing | Recommendations, each with its reasons from the customers' answers. |
-| Content to publish: blog, social posts, stories, newsletter, news posts | Content | First asks what the content is for, then offers insights to pick from, then drafts with their evidence. |
-| A new research, or to finish or change the setup of a draft one | Briefing | Asks the setup questions one at a time and stores the answers. Creates data in Volto. |
-| A survey for an existing research, or changes to its questions | Survey | The survey created at once, with link, QR code and embed code. Creates, changes and deletes data in Volto. |
-| How surveys are doing | Surveys (no agent) | Each survey with its status; for one survey the people who started and finished, answers recorded and relevant, first and last answer, and its link, QR code and embed code. Changes nothing. |
-| To read a finished report | Reports (no agent) | The report as text, each chart as a table of its numbers. |
+## Volto's answers
 
-A finished report is an earlier result. For current numbers, ask the Insights agent,
-also when a report covers the topic.
+- After each `volto_ask_insights`, `volto_ask_marketing` or `volto_ask_content` answer,
+  offer two or three short follow-up questions that fit the answer.
+- What a finished report says is an earlier result: say so, and get current numbers from
+  `volto_ask_insights`.
+- When you reword, shorten or adapt delivered drafts yourself, keep every quote exactly as
+  given, and the speaker, role and source of every named quote.
 
-## Tips to share with the user
+## Briefing a new research
 
-- Ask one question at a time, in your own words. An agent asks back when a question is unclear.
-- An analysis can take a few minutes. When it is still running, ask "show the result" a moment later.
-- For content, say what it is for if you already know it (goal, occasion, channel, audience, tone). If not, the Content agent asks.
-- A news topic or a pasted article can be the hook of a post. Paste the article in full.
-- Drafts can be shortened, reworded or adapted to another channel right here in Claude. Numbers, quotes and the names of quoted people stay exactly as delivered.
-- When you start a new research, ask Claude to use material you give it, such as a brief you paste, for the setup answers.
+- Send what the user writes for the briefing.
+- When the user asks you to use material they give you, such as a brief they paste, send
+  the answers it holds in one message, naming each question and saying that they come
+  from the user's material.
+- Never skip a question on the user's behalf: the research is final as soon as every
+  question is answered or skipped.
 
-## Workflows with several steps
+## Jobs with several steps
 
-For jobs that use more than one agent, read `references/workflows.md`. It covers:
-from a question to a post, from a strategy to content, a post on a news topic, a new
-research from the user's material, and checking what is already known before a new
-study.
-
-## Material and when to read it
-
-| File | Read it when |
-|---|---|
-| `references/workflows.md` | The job needs more than one agent, or the user asks "how do I get from X to Y". |
-| `references/insights.md` | The user asks how to get good answers from their data, what an answer contains, or how reports relate to new analyses. |
-| `references/marketing.md` | The user asks what the Marketing agent can decide or how to use a strategy afterwards. |
-| `references/content.md` | The user wants content and asks how it works, which formats exist, or how to change drafts. |
-| `references/research-setup.md` | The user wants to start a research or a survey, or asks how surveys are doing. |
+1. **From a new research to its first results:** `volto_ask_briefing` until the research
+   is final, then `volto_ask_survey` to create its survey, `volto_get_surveys` to see how
+   it is doing, and `volto_ask_insights` once answers are in.
+2. **Before a new study:** `volto_ask_knowledge` to check whether a project already covers
+   the topic. If one does, `volto_ask_insights` for current numbers from it; if none does,
+   `volto_ask_briefing`.
