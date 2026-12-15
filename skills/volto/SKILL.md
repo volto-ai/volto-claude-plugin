@@ -14,7 +14,11 @@ answers come only from what their customers said.
 
 ## Finding the project
 
-When the project for a question is not clear, find it with `volto_find_research`.
+- When the project for a question is not clear, find it with `volto_find_research`.
+- When it finds no project, tell the user that the workspace has no research with answers
+  yet.
+- When the user moves to another project, start fresh: call the next Volto tool without a
+  `conversation_id`.
 
 ## New users
 
