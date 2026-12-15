@@ -29,10 +29,11 @@ agent they need is not included, say so: the workspace can ask Volto to add it.
 |---|---|---|
 | What customers said, how many, quotes, which groups differ, why | Insights | An answer with shares, group comparisons tested for chance, quotes and the limits of the data. Takes up to a few minutes. |
 | What the research already covers: was X ever asked, which project fits, what a project set out to learn, what reports found | Knowledge | An answer with its sources. Takes up to a minute. Does not count people. |
-| Where to focus, how to position, where the potential is, what to prioritise or stop | Strategy (`volto_help` lists it as Marketing agent) | Recommendations, each with its reasons from the customers' answers. |
+| Where to focus, how to position, where the potential is, what to prioritise or stop | Marketing | Recommendations, each with its reasons from the customers' answers. |
 | Content to publish: blog, social posts, stories, newsletter, news posts | Content | First asks what the content is for, then offers insights to pick from, then drafts with their evidence. |
 | A new research, or to finish or change the setup of a draft one | Briefing | Asks the setup questions one at a time and stores the answers. Creates data in Volto. |
-| A survey for an existing research, changes to its questions, how surveys are doing | Survey | The survey created at once, with link, QR code and embed code; or the numbers of a survey. Creates data in Volto. |
+| A survey for an existing research, or changes to its questions | Survey | The survey created at once, with link, QR code and embed code. Creates, changes and deletes data in Volto. |
+| How surveys are doing | Surveys (no agent) | Each survey with its status; for one survey the people who started and finished, answers recorded and relevant, first and last answer, and its link, QR code and embed code. Changes nothing. |
 | To read a finished report | Reports (no agent) | The report as text, each chart as a table of its numbers. |
 
 A finished report is an earlier result. For current numbers, ask the Insights agent,
@@ -45,7 +46,7 @@ also when a report covers the topic.
 - For content, say what it is for if you already know it (goal, occasion, channel, audience, tone). If not, the Content agent asks.
 - A news topic or a pasted article can be the hook of a post. Paste the article in full.
 - Drafts can be shortened, reworded or adapted to another channel right here in Claude. Numbers, quotes and the names of quoted people stay exactly as delivered.
-- When you start a new research, your own files and earlier messages in Claude can answer many of the setup questions.
+- When you start a new research, ask Claude to use material you give it, such as a brief you paste, for the setup answers.
 
 ## Workflows with several steps
 
@@ -60,6 +61,6 @@ study.
 |---|---|
 | `references/workflows.md` | The job needs more than one agent, or the user asks "how do I get from X to Y". |
 | `references/insights.md` | The user asks how to get good answers from their data, what an answer contains, or how reports relate to new analyses. |
-| `references/strategy.md` | The user asks what the Strategy agent can decide or how to use a strategy afterwards. |
+| `references/marketing.md` | The user asks what the Marketing agent can decide or how to use a strategy afterwards. |
 | `references/content.md` | The user wants content and asks how it works, which formats exist, or how to change drafts. |
 | `references/research-setup.md` | The user wants to start a research or a survey, or asks how surveys are doing. |

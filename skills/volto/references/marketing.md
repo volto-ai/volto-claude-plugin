@@ -1,6 +1,6 @@
-# Strategic decisions
+# Strategic decisions (Marketing agent)
 
-## What the Strategy agent decides
+## What the Marketing agent decides
 
 Strategic decisions backed by one research project:
 
@@ -16,6 +16,6 @@ answer contains a strategy, it is shown in full.
 ## Which agent
 
 - What customers said: Insights agent.
-- What to decide: Strategy agent.
+- What to decide: Marketing agent.
 - Content to publish: Content agent. A strategy can be handed to it when the user wants
   content for that strategy.
