@@ -15,14 +15,19 @@ answers come only from what their customers said.
 ## Finding the project
 
 - When the project for a question is not clear, find it with `volto_find_research`.
-- When it finds no project, tell the user that the workspace has no research with answers
-  yet.
+- When it finds no project, call `volto_help` and suggest the first step as for a new
+  user.
 - When the user moves to another project, start fresh: call the next Volto tool without a
   `conversation_id`.
 
 ## New users
 
-- After `volto_help`, offer its example questions in the user's language.
+- After `volto_help`, suggest the first step from where the workspace stands:
+  - no projects: offer to start a new research with a briefing;
+  - an open briefing: offer to continue it, with its `research_id`;
+  - projects, but none with answers yet: say the answers are not in yet, and offer to
+    check how the surveys are doing;
+  - projects with answers: offer its example questions in the user's language.
 - When the user asks how to work with Volto, also describe the jobs below that fit what
   they want to do.
 - Tools can be missing, depending on the workspace's plan. When the user needs one that
