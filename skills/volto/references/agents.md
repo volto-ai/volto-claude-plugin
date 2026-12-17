@@ -29,6 +29,11 @@ names what this workspace includes. Knowledge, reports and the briefing are alwa
 - **How long:** up to a few minutes. When it is still running, the user can ask "show
   the result" a moment later.
 - **What it asks you:** it asks back when a question is unclear.
+- **Example questions:**
+  - "What do customers like and dislike most?"
+  - "Which topics come up most often?"
+  - "How do women and men differ in their answers?"
+  - "Why do customers mention <a topic>?"
 - **Not for:** strategy (Marketing) or content to publish (Content).
 
 ## Marketing: what to decide
@@ -41,6 +46,11 @@ names what this workspace includes. Knowledge, reports and the briefing are alwa
   - what to prioritise
 - **What you get:** each decision as a recommendation with its reasons from the
   customers' answers; a full strategy document when the answer contains one.
+- **Example questions:**
+  - "Which audience should we focus on next year?"
+  - "How should we position ourselves towards <a customer group>?"
+  - "Where is our biggest growth potential?"
+  - "What should we stop doing?"
 - **Afterwards:** a strategy can go to the Content agent when the user wants content
   for it.
 
@@ -62,22 +72,33 @@ names what this workspace includes. Knowledge, reports and the briefing are alwa
 - **Changing drafts:** shortening, rewording or adapting a draft to another channel
   happens right in Claude, without a new request to Volto.
 - It replies in the language the user writes in.
+- **Example questions:**
+  - "I need LinkedIn posts for our product launch."
+  - "Write a story about <a topic> for Instagram."
+  - "What could we post about this research?"
+  - "Turn this strategy into a short blog post."
 
 ## Knowledge: what the workspace already knows
 
 - **For:** which project fits a question, what the surveys asked, what a project set
-  out to learn, and what finished reports found. Questions like "Have we ever asked
-  about price?" or "What do our reports say about why customers cancel?"
+  out to learn, and what finished reports found.
 - **What you get:** an answer with its sources. It searches by meaning, in any
   language, across all projects.
 - **How long:** up to a minute.
 - **Not for:** analysing answers or counting people (Insights).
+- **Example questions:**
+  - "Have we ever asked about price?"
+  - "Which project is about switching providers?"
+  - "What did we want to learn in project <name>?"
+  - "What do our reports say about why customers cancel?"
 
 ## Reports: finished results to read
 
 - **For:** reading a finished report, in full or one section at a time.
 - **What you get:** the report as text with its quotes and tables; each chart comes as
   the table of its numbers.
+- **Example questions:**
+  - "Show me the finished reports of this research."
 
 ## Briefing: start a new research
 
@@ -89,6 +110,8 @@ names what this workspace includes. Knowledge, reports and the briefing are alwa
 - **With material:** a user who has a brief or other material about the project can
   give it to Claude and ask Claude to use it for the briefing answers; the Briefing
   agent asks the rest.
+- **Example questions:**
+  - "Start a new research about why customers cancel."
 
 ## Survey: create and change surveys
 
@@ -98,6 +121,8 @@ names what this workspace includes. Knowledge, reports and the briefing are alwa
   code to share.
 - **Changes:** open questions can be added, reworded, archived, restored or deleted, and
   demographic questions added, edited or deleted. Changes take effect right away.
+- **Example questions:**
+  - "Create a survey about why people stop using our app."
 
 ## How surveys are doing
 
@@ -106,6 +131,8 @@ names what this workspace includes. Knowledge, reports and the briefing are alwa
 - For one survey: people who started and finished, answers recorded and relevant, the
   first and last answer, the answers per question, and its link, QR code and embed code.
 - What customers said in their answers is a question for Insights.
+- **Example questions:**
+  - "How are my surveys doing?"
 
 ## Tips to share with the user
 
