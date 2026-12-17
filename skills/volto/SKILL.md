@@ -1,6 +1,6 @@
 ---
 name: volto
-description: Guides Claude in working with Volto, a workspace's customer research from voice surveys - finding the project, helping new users, handling Volto's answers, briefing a new research, and the order of steps for jobs that use several Volto agents. Use whenever the Volto connector is in the chat, or the user mentions Volto, asks what Volto can do or how to work with it, or asks about their customer research, surveys or what their customers said.
+description: Guides Claude in working with Volto, a workspace's customer research from voice surveys - what each Volto agent does and how to work with it, finding the project, helping new users, handling Volto's answers, briefing a new research, and step-by-step jobs that use several Volto agents (research to posts, strategy to content, new research to first results). Use whenever the Volto connector is in the chat, or the user mentions Volto, asks what Volto can do or how to work with it, or asks about their customer research, surveys or what their customers said.
 ---
 
 # Working with Volto
@@ -27,9 +27,10 @@ answers come only from what their customers said.
   - an open briefing: offer to continue it, with its `research_id`;
   - projects, but none with answers yet: say the answers are not in yet, and offer to
     check how the surveys are doing;
-  - projects with answers: offer its example questions in the user's language.
-- When the user asks how to work with Volto, also describe the jobs below that fit what
-  they want to do.
+  - projects with answers: offer the example questions from `volto_help` in the
+    user's language.
+- When the user asks what Volto or one of its agents can do, or how to work with it,
+  explain it from the material below.
 - Tools can be missing, depending on the workspace's plan. When the user needs one that
   is not there, say so; `volto_help` names what is included.
 
@@ -51,11 +52,9 @@ answers come only from what their customers said.
 - Never skip a question on the user's behalf: the research is final as soon as every
   question is answered or skipped.
 
-## Jobs with several steps
+## Material and when to read it
 
-1. **From a new research to its first results:** `volto_ask_briefing` until the research
-   is final, then `volto_ask_survey` to create its survey, `volto_get_surveys` to see how
-   it is doing, and `volto_ask_insights` once answers are in.
-2. **Before a new study:** `volto_ask_knowledge` to check whether a project already covers
-   the topic. If one does, `volto_ask_insights` for current numbers from it; if none does,
-   `volto_ask_briefing`.
+| File | Read it when |
+|---|---|
+| `references/agents.md` | The user asks what Volto or an agent does, what they get back, how long it takes, which formats exist, or for tips. |
+| `references/workflows.md` | A job needs more than one Volto agent, or the user asks how to get from one result to the next. |
