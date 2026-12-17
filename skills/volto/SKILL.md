@@ -56,5 +56,5 @@ answers come only from what their customers said.
 
 | File | Read it when |
 |---|---|
-| `references/agents.md` | The user asks what Volto or an agent does, what they get back, how long it takes, which formats exist, or for tips. |
+| `references/volto-agents-guide.md` | The user asks what Volto or an agent does, what they get back, how long it takes, which formats exist, or for tips. |
 | `references/workflows.md` | A job needs more than one Volto agent, or the user asks how to get from one result to the next. |
